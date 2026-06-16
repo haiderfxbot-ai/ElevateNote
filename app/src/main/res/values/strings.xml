@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ElevateNote</string>
+
+    <string name="all_notes">All Notes</string>
+    <string name="pinned_notes">Pinned</string>
+    <string name="favorites">Favorites</string>
+    <string name="archive">Archive</string>
+    <string name="trash">Trash</string>
+    <string name="categories">Categories</string>
+    <string name="tags">Tags</string>
+    <string name="settings">Settings</string>
+    <string name="search">Search notes…</string>
+
+    <string name="create_note">Create Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="note_title_hint">Title</string>
+    <string name="note_content_hint">Start writing…</string>
+
+    <string name="pin_note">Pin</string>
+    <string name="unpin_note">Unpin</string>
+    <string name="favorite_note">Favorite</string>
+    <string name="unfavorite_note">Unfavorite</string>
+    <string name="archive_note">Archive</string>
+    <string name="unarchive_note">Unarchive</string>
+    <string name="duplicate_note">Duplicate</string>
+    <string name="share_note">Share</string>
+    <string name="export_txt">Export as TXT</string>
+    <string name="export_pdf">Export as PDF</string>
+    <string name="import_note">Import Note</string>
+
+    <string name="sort_by">Sort by</string>
+    <string name="sort_updated">Last modified</string>
+    <string name="sort_created">Date created</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_color">Color</string>
+
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="app_lock">App Lock</string>
+    <string name="set_pin">Set PIN</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="incorrect_pin">Incorrect PIN</string>
+    <string name="backup">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="backup_success">Backup successful</string>
+    <string name="restore_success">Restore successful</string>
+    <string name="backup_failed">Backup failed</string>
+    <string name="restore_failed">Restore failed</string>
+
+    <string name="add_category">Add Category</string>
+    <string name="edit_category">Edit Category</string>
+    <string name="delete_category">Delete Category</string>
+    <string name="category_name_hint">Category name</string>
+    <string name="no_categories">No categories yet</string>
+
+    <string name="add_tag">Add Tag</string>
+    <string name="edit_tag">Edit Tag</string>
+    <string name="delete_tag">Delete Tag</string>
+    <string name="tag_name_hint">Tag name</string>
+    <string name="no_tags">No tags yet</string>
+
+    <string name="empty_trash">Empty Trash</string>
+    <string name="empty_trash_confirm">Permanently delete all items in trash?</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="restore_note">Restore</string>
+    <string name="permanently_delete">Permanently Delete</string>
+
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="checklist">Checklist</string>
+    <string name="rich_text">Rich Text</string>
+
+    <string name="word_count">Words: %d</string>
+    <string name="char_count">Characters: %d</string>
+
+    <string name="confirm_delete">Delete this note?</string>
+    <string name="confirm_delete_message">This note will be moved to trash.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+
+    <string name="no_notes">No notes yet</string>
+    <string name="no_notes_message">Tap + to create your first note</string>
+    <string name="no_results">No results found</string>
+
+    <string name="versions">Versions</string>
+    <string name="version_number">Version %d</string>
+    <string name="restore_version">Restore this version?</string>
+
+    <string name="select_color">Select Color</string>
+    <string name="select_category">Select Category</string>
+    <string name="select_tags">Select Tags</string>
+
+    <string name="quick_note">Quick Note</string>
+    <string name="new_note">New Note</string>
+
+    <string name="note_locked">Note is locked</string>
+    <string name="unlock_note">Unlock Note</string>
+    <string name="lock_note">Lock Note</string>
+    <string name="set_note_pin">Set Note PIN</string>
+
+    <string name="import_from_file">Import from file</string>
+    <string name="export_to_file">Export to file</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="made_with">Made with care</string>
+
+    <string name="format_bold">Bold</string>
+    <string name="format_italic">Italic</string>
+    <string name="format_underline">Underline</string>
+    <string name="format_heading">Heading</string>
+    <string name="format_bullet">Bullet List</string>
+</resources>
